@@ -1,0 +1,130 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap");
+@import url(variables.css);
+
+
+body {
+  background-color: var(--background-color);
+  font-family: "Poppins", sans-serif;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+#fotoPrincipal {
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 50px auto 10px auto;
+}
+
+h1 {
+  margin: 0px;
+  font-weight: 600;
+}
+
+/* Estilos para el encabezado h1 al pasar el mouse */
+h1:hover {
+  color: var(--highlighted-color);
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+#navegacion a:hover {
+  color: var(--highlighted-color);
+  cursor: pointer;
+}
+#descripcion:hover {
+  visibility: visible;
+  border: var(--highlighted-color) 3px solid;
+  transition: border 0.3s ease;
+}
+#nombre {
+  margin: 0;
+  padding: 0;
+}
+
+#descripcion {
+  text-align: center;
+  border-radius: 5px;
+  font-size: 15px;
+  line-height: 1.2;
+  width: 90%;
+  margin: 10px auto 0px auto;
+}
+
+h2 {
+  font-weight: 400;
+  margin-bottom: 10px;
+  line-height: 10px;
+}
+#experiencia-laboral {
+  list-style-position: inside;
+  text-align: center;
+}
+#habilidades {
+  flex: 1;
+  display: flex;
+  justify-content: space-between; 
+}
+#idiomas,
+#tecnologias {
+  text-align: center;
+  width: 45%;
+  margin-bottom: 20px;
+}
+#habilidades li {
+  list-style-position: inside;
+  list-style-type: none;
+  text-align: center;
+  padding-right: 32px;
+  margin: 0;
+}
+#educacion {
+  text-align: center;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: var(--background-color);
+}
+#navegacion a {
+ text-decoration: none;
+  color: var(--text-color);
+  font-weight: 600;
+  padding: 10px 15px;
+  transition: color 0.3s ease, background-color 0.3s ease;
+}
+main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: 90%;
+  margin: 0 auto;
+  gap: 20px;
+}
+
+#contact-info {
+  flex: 1;
+  text-align: center; 
+}
+#biografia {
+  text-align: center;
+}
+footer {
+  text-align: center;
+  margin-top: 20px;
+  font-weight: 400;
+}
